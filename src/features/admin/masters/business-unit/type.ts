@@ -15,3 +15,9 @@ export interface BusinessUnitFormSheetProps{
   handleSubmit:()=>void;
   form: BusinessUnit
 }
+
+export type ActiveBusinessUnit = {
+    id?: string;
+  businessUnitName?: string;
+
+}
