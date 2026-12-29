@@ -1,6 +1,8 @@
 export interface User {
 
     username?: string;
+    userId?: string;
+    status?: string;
 }
 
 export type loginPayload = {

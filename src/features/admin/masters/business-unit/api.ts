@@ -21,3 +21,9 @@ export const updateBusinessUnit = async(bu:BusinessUnit)=>{
 export const deleteBusinessUnit = async(id:string)=>{
     return mastersApiClient.delete(`/businessUnit/${id}`)
 }
+
+export const getActiveBusinessUnits = async()=>{
+    const response = await mastersApiClient.get('/active-business-unit');
+    console.log("get active business units response:",response?.data?.data);
+    return response?.data?.data;
+}
